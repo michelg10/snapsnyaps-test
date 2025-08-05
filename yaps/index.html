@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snaps.n.yaps by michel</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="home-header-container">
+            <div class="home-header-content">
+    <div class="home-header-left">
+        <img src="/res/logo.png" alt="snapsnyaps logo" class="home-header-logo">
+    </div>
+    <div class="home-header-right">
+        <div class="home-header-site-title">
+            <div class="home-header-title-element snaps">
+                <img src="/res/logo-nav-items/snaps.svg" alt="snaps">
+            </div>
+            <div class="home-header-title-element n" id="n-element">
+                <img src="/res/logo-nav-items/n.svg" alt="n">
+            </div>
+            <div class="home-header-title-element slash" id="slash-element">
+                <img src="/res/logo-nav-items/slash.svg" alt="/">
+            </div>
+            <div class="home-header-title-element yaps" id="yaps-element">
+                <img src="/res/logo-nav-items/yaps.svg" alt="yaps">
+            </div>
+        </div>
+        <div class="home-header-subtitle">thoughts, miniblogs, and works by michel guo</div>
+    </div>
+</div>
+        </div>
+        
+        <!-- Body Section -->
+        <div class="body-container">
+            
+<div class="body-content">
+    <!-- Content Selector -->
+    <div class="content-selector">
+        <div class="selector-background">
+            <div class="selector-tabs">
+                <div class="tab active" data-category="all">All Yaps</div>
+                <div class="tab" data-category="photo">Photo</div>
+                <div class="tab" data-category="tech">Tech & AI</div>
+                <div class="tab" data-category="personal">Personal</div>
+                <div class="tab" data-category="misc">Misc.</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Blog Posts -->
+    <div class="blog-posts" id="blog-posts">
+        
+            <div class="blog-post-item" data-category="photo">
+                <div class="post-image">
+                    <img src="/markdown-posts/polaroid-flip-review/flip.png" alt="A Polaroid Flip Field Report: 1000 shots later">
+                </div>
+                <div class="post-content">
+                    <div class="post-byline">Long-form • Photography • Published July 29th, 2025</div>
+                    <div class="post-title">A Polaroid Flip Field Report: 1000 shots later</div>
+                    <div class="post-subtitle">A point-and-shoot with a sharp lens, powerful flash, and disappointing autofocus capable of occasional deliberate image-making.</div>
+                </div>
+            </div>
+        
+            <div class="blog-post-item" data-category="tech">
+                <div class="post-image">
+                    <img src="/markdown-posts/reflection-on-ai-1124/home.png" alt="a reflection on the modern state of ai">
+                </div>
+                <div class="post-content">
+                    <div class="post-byline">Long-form • AI and Alignment • Written November 4th, 2024</div>
+                    <div class="post-title">a reflection on the modern state of ai</div>
+                    <div class="post-subtitle">michel discusses openai o1, the potential of language models for agi, and his cynical outlook on alignment</div>
+                </div>
+            </div>
+        
+    </div>
+</div>
+
+<script>
+// Set initial page state for yaps
+document.addEventListener('DOMContentLoaded', function() {
+    window.snapsnyapsCurrentPage = 'yaps';
+});
+</script>
+        </div>
+    </div>
+    
+    <script src="/js/main.js"></script>
+</body>
+</html>
