@@ -22,12 +22,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     
     function initializePage() {
-        // Set URL to current page without reloading
-        if (window.location.pathname === '/') {
-            window.history.replaceState({}, '', '/yaps/');
-            currentPage = 'yaps';
-        }
-        
         // Slash element starts invisible and snaps starts at full opacity
         const slashElement = document.getElementById('slash-element');
         const snapsElement = document.querySelector('.home-header-title-element.snaps');
